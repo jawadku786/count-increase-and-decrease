@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #box{
+         width:450px;height:450px;background:rgb(229, 126, 148);
+            font-size:40px;display:flex;justify-content:center;
+            align-items:center;cursor:pointer;
+            outline: none;
+             border-radius: 10px;
+             margin-left: 530px;
+        }
+
+        #b2{
+            margin-left: 550px;
+            margin-top: 50px;
+            height: 30px;
+            width: 100px;
+            background-color: burlywood;
+            border: none;
+        }
+        #b3{
+            margin-left: 50px;
+            margin-top: 50px;
+            height: 30px;
+            width: 100px;
+            background-color: blueviolet;
+            border: none;
+        }
+        #button{
+            margin-left: 50px;
+            margin-top: 50px;
+            height: 30px;
+            width: 100px;
+            background-color: aqua;
+            border: none;
+        }
+</style>
+</head>
+<body>
+      <h1 style="text-align: center; text-decoration: underline;">Click The Boxes to Increase & Decrease Count</h1>
+    <div class="container">
+
+    <div id="box">
+        <h1 id="p1">0</h1>
+    </div>
+   
+    <button id="b2" onclick="increases()">Increase</button>
+     <button id="b3" onclick="decreases()">Decrease</button>
+     <button id="button" onclick="reset()">Reset</button>
+
+      <script>
+        
+      let value=0;
+              function increases(){
+                   document.getElementById('p1').innerHTML=value++
+              }
+                   function decreases(){
+                          document.getElementById('p1').innerHTML=value--
+
+                   }
+
+                   function reset(){
+                    value=0
+                    document.getElementById('p1').innerHTML= value
+                   }
+              </script>
+</body>
+</html>
